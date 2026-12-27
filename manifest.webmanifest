@@ -1,0 +1,17 @@
+{
+  "name": "Swa · Duyệt tin chào",
+  "short_name": "Swa",
+  "description": "Duyệt câu trả lời soạn sẵn cho khách tiềm năng của Ruaxah01",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#161513",
+  "theme_color": "#e2553a",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
